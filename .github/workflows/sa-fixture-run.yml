@@ -18,7 +18,7 @@ jobs:
 
       - name: Run Pylint
         if: inputs.language == 'python'
-        uses: JacobDomagala/StaticAnalysis@c07914c2946b3044ad1b1c1e221cf939c9de5a28
+        uses: JacobDomagala/StaticAnalysis@b94c32f3be911fb47904492a62f036fbfc7e161f
         with:
           language: Python
           comment_title: Python
@@ -34,7 +34,7 @@ jobs:
 
       - name: Analyze the CMake project
         if: inputs.language == 'cpp'
-        uses: JacobDomagala/StaticAnalysis@c07914c2946b3044ad1b1c1e221cf939c9de5a28
+        uses: JacobDomagala/StaticAnalysis@b94c32f3be911fb47904492a62f036fbfc7e161f
         with:
           comment_title: SA CMake output
           exclude_dir: lib
@@ -44,7 +44,7 @@ jobs:
 
       - name: Analyze the user compilation database
         if: "!cancelled() && inputs.language == 'cpp'"
-        uses: JacobDomagala/StaticAnalysis@c07914c2946b3044ad1b1c1e221cf939c9de5a28
+        uses: JacobDomagala/StaticAnalysis@b94c32f3be911fb47904492a62f036fbfc7e161f
         with:
           comment_title: SA non-CMake output
           exclude_dir: lib
