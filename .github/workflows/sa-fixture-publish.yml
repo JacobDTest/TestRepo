@@ -1,0 +1,12 @@
+name: Publish StaticAnalysis fixture results
+
+on:
+  workflow_run:
+    workflows: ["StaticAnalysis fixture cpp", "StaticAnalysis fixture python"]
+    types: [completed]
+
+jobs:
+  publish:
+    permissions:
+      pull-requests: write
+    uses: JacobDomagala/StaticAnalysis/.github/workflows/publish-fork-result.yml@b94c32f3be911fb47904492a62f036fbfc7e161f
