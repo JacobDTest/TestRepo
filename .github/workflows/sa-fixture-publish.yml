@@ -9,4 +9,4 @@ jobs:
   publish:
     permissions:
       pull-requests: write
-    uses: JacobDomagala/StaticAnalysis/.github/workflows/publish-fork-result.yml@e59a48c5429dc8d82e04abdbb0698629523170c9
+    uses: JacobDomagala/StaticAnalysis/.github/workflows/publish-fork-result.yml@68c051db3a08f029abc718e751fc85a4b1b8eab2
